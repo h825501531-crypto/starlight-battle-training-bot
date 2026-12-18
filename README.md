@@ -8,9 +8,9 @@ My bot is **starlight**: https://battle.training/bots/starlight
 
 ## Record
 
-- Ranked sets played: [fill at submission, must be >= 100]
-- Record: [fill: W-L-D]
-- Rating: [fill] (ladder: https://battle.training/ladder)
+- Ranked sets played: 101
+- Record: 42-35-24
+- Rating: 1543 (ladder: https://battle.training/ladder)
 - Versions: three so far. The first two taught us that beating the official practice bots locally means almost nothing on the real ladder, and that most of our losses were lost on points, not in firefights.
 
 ## Try it
